@@ -1,0 +1,628 @@
+{
+  "metadata": {
+    "nombre": "AccesoPro - Temario Completo",
+    "version": "2.0.0",
+    "descripcion": "Temario extendido para pruebas de acceso a Grado Medio, Grado Superior y Universidad (+25/+45)",
+    "fecha": "2026-08-03",
+    "total_temas": 35
+  },
+  "temas": [
+    {
+      "id": "gm-001",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Lengua Castellana",
+      "titulo": "La comunicación y sus elementos",
+      "contenido": "La comunicación es el proceso mediante el cual se transmite información entre un emisor y un receptor. Los elementos fundamentales son: emisor (quien envía el mensaje), receptor (quien lo recibe), mensaje (la información transmitida), canal (medio físico por el que viaja el mensaje), código (sistema de signos compartido) y contexto (situación en la que se produce la comunicación). La comunicación puede ser verbal (oral o escrita) o no verbal (gestos, imágenes, sonidos). El ruido es cualquier interferencia que dificulta la comunicación. La retroalimentación o feedback permite al emisor saber si el mensaje fue comprendido.",
+      "palabras_clave": [
+        "comunicación",
+        "emisor",
+        "receptor",
+        "mensaje",
+        "canal",
+        "código",
+        "contexto",
+        "feedback",
+        "ruido"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-002",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Categorías gramaticales",
+      "contenido": "Las categorías gramaticales son clases de palabras según su función: sustantivos (nombran personas, animales, cosas, ideas), adjetivos (califican al sustantivo, pueden ser especificativos o explicativos), verbos (expresan acciones, estados o procesos), adverbios (modifican al verbo, adjetivo u otro adverbio; hay de tiempo, lugar, modo, cantidad, afirmación, negación y duda), preposiciones (relacionan palabras: a, ante, bajo, con, contra, de, desde, durante, en, entre, hacia, hasta, mediante, para, por, según, sin, so, sobre, tras), conjunciones (unen palabras u oraciones, coordinantes o subordinantes), determinantes (artículos, demostrativos, posesivos, numerales, indefinidos) y pronombres (sustituyen al sustantivo).",
+      "palabras_clave": [
+        "sustantivo",
+        "adjetivo",
+        "verbo",
+        "adverbio",
+        "preposición",
+        "conjunción",
+        "determinante",
+        "pronombre",
+        "categoría gramatical"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-003",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Matemáticas",
+      "titulo": "Operaciones básicas con fracciones",
+      "contenido": "Una fracción representa una parte de un todo. Se compone de numerador (partes que tomamos) y denominador (partes totales). Para sumar o restar fracciones con igual denominador, se suman o restan los numeradores y se mantiene el denominador. Con distinto denominador, hay que obtener el mínimo común múltiplo (mcm) de los denominadores y convertir las fracciones a equivalentes. Para multiplicar fracciones, se multiplican numeradores entre sí y denominadores entre sí. Para dividir, se multiplica la primera fracción por la inversa de la segunda. Las fracciones pueden ser propias (numerador menor), impropias (numerador mayor) o equivalentes (misma cantidad, distintos números).",
+      "palabras_clave": [
+        "fracción",
+        "numerador",
+        "denominador",
+        "mcm",
+        "suma",
+        "resta",
+        "multiplicación",
+        "división",
+        "fracción equivalente"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-004",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Matemáticas",
+      "titulo": "Regla de tres y porcentajes",
+      "contenido": "La regla de tres simple resuelve problemas de proporcionalidad. Si dos magnitudes son directamente proporcionales, al aumentar una aumenta la otra en la misma proporción. Si son inversamente proporcionales, al aumentar una disminuye la otra. Para calcular el porcentaje, se multiplica la cantidad por el tanto por ciento y se divide entre 100. El descuento o incremento porcentual aplica el porcentaje a la cantidad base. El interés simple: I = C·r·t / 100, donde C es capital, r el tanto por ciento y t el tiempo.",
+      "palabras_clave": [
+        "regla de tres",
+        "porcentaje",
+        "proporcionalidad directa",
+        "proporcionalidad inversa",
+        "descuento",
+        "interés simple"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-005",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Ortografía y acentuación",
+      "contenido": "Las palabras agudas llevan tilde cuando terminan en n, s o vocal. Las llanas llevan tilde cuando terminan en consonante que no sea n ni s. Las esdrújulas y sobresdrújulas llevan tilde siempre. Los diptongos son dos vocales en la misma sílaba (abierta + cerrada o dos cerradas). Los hiatos son dos vocales abiertas en sílabas distintas. La tilde diacrítica diferencia palabras con igual forma pero distinta función: tú/tu, él/el, sí/si, mí/mi, té/te, dé/de, sé/se, más/mas, aún/aun.",
+      "palabras_clave": [
+        "tilde",
+        "acentuación",
+        "aguda",
+        "llana",
+        "esdrújula",
+        "diptongo",
+        "hiato",
+        "tilde diacrítica"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-006",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Sintaxis: la oración simple",
+      "contenido": "La oración simple tiene un solo verbo conjugado. Tiene sujeto (quien realiza la acción o de quien se dice algo) y predicado (lo que se dice del sujeto). El núcleo del sujeto es un sustantivo o pronombre; el núcleo del predicado es el verbo. Los complementos: complemento directo (qué o quién), indirecto (a quién o para quién), circunstancial (tiempo, lugar, modo, cantidad, compañía, instrumento, causa, finalidad), atributo (con verbos copulativos ser, estar, parecer) y predicativo. Las oraciones pueden ser copulativas (ser, estar, parecer) o predicativas (el resto de verbos).",
+      "palabras_clave": [
+        "oración simple",
+        "sujeto",
+        "predicado",
+        "complemento directo",
+        "indirecto",
+        "circunstancial",
+        "atributo"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gm-007",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Matemáticas",
+      "titulo": "Números enteros y operaciones",
+      "contenido": "Los números enteros incluyen naturales (positivos), sus opuestos (negativos) y el cero. El valor absoluto de un número es su distancia al cero, siempre positivo. Para sumar enteros del mismo signo se suman los valores absolutos y se mantiene el signo. De distinto signo se restan y se pone el signo del mayor. La regla de los signos: positivo por positivo da positivo, positivo por negativo da negativo, negativo por positivo da negativo, negativo por negativo da positivo. Las operaciones combinadas siguen la jerarquía: paréntesis, potencias, multiplicación/división, suma/resta.",
+      "palabras_clave": [
+        "número entero",
+        "valor absoluto",
+        "recta numérica",
+        "regla de los signos",
+        "jerarquía de operaciones",
+        "negativo"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-008",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Matemáticas",
+      "titulo": "Introducción a la geometría",
+      "contenido": "La geometría estudia las propiedades de las figuras en el plano y el espacio. Elementos básicos: punto, recta, plano. Ángulos: agudo (<90 grados), recto (90), obtuso (>90), llano (180). El perímetro es la suma de los lados. El área es la medida de la superficie interior. Área del cuadrado (l al cuadrado), rectángulo (base por altura), triángulo (base por altura entre 2), círculo (pi por radio al cuadrado), trapecio ((B+b) por h entre 2). El teorema de Pitágoras: en un triángulo rectángulo, hipotenusa al cuadrado = suma de cuadrados de los catetos.",
+      "palabras_clave": [
+        "geometría",
+        "ángulo",
+        "perímetro",
+        "área",
+        "teorema de Pitágoras",
+        "triángulo",
+        "círculo"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-009",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Introducción a la literatura: narrativa y poesía",
+      "contenido": "La literatura es el arte de la palabra escrita. Géneros literarios: narrativa (cuenta historias), poesía (expresa sentimientos en verso), teatro (representa historias mediante diálogo) y ensayo (expone ideas argumentadas). Subgéneros narrativos: cuento (breve), novela (extenso), leyenda (tradicional con elementos fantásticos). La poesía se estructura en versos y estrofas. Verso de arte mayor (más de 8 sílabas) o menor (8 o menos). Rima consonante (vocales y consonantes) o asonante (solo vocales).",
+      "palabras_clave": [
+        "literatura",
+        "narrativa",
+        "poesía",
+        "teatro",
+        "ensayo",
+        "novela",
+        "cuento",
+        "verso",
+        "estrofa",
+        "rima"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gm-010",
+      "prueba": "Acceso a Grado Medio",
+      "asignatura": "Matemáticas",
+      "titulo": "Estadística básica y probabilidad",
+      "contenido": "La estadística recoge, organiza y analiza datos. Variables cualitativas (categorías) o cuantitativas (números). Medidas de centralización: media aritmética (suma de datos entre número de datos), mediana (valor central ordenando los datos) y moda (valor que más se repite). Medidas de dispersión: rango (máximo menos mínimo). La probabilidad mide la posibilidad de un suceso. Regla de Laplace: P(A) = casos favorables / casos posibles. La probabilidad va de 0 (imposible) a 1 (seguro). Probabilidad del suceso contrario: 1 - P(A).",
+      "palabras_clave": [
+        "estadística",
+        "media",
+        "mediana",
+        "moda",
+        "probabilidad",
+        "Laplace",
+        "variable",
+        "rango"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gs-001",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Tipología textual y comprensión lectora",
+      "contenido": "Los textos se clasifican en: narrativos (cuentan historia con personajes, tiempo y espacio), descriptivos (detallan características), expositivos (explican ideas objetivamente: introducción, desarrollo, conclusión), argumentativos (defienden una opinión con razones) y dialogados (reproducen conversaciones). La comprensión lectora implica identificar idea principal, ideas secundarias, intención del autor y destinatario. Conectores discursivos: adición (además, también), contraste (pero, sin embargo), causa (porque, puesto que), consecuencia (por tanto, así que), orden (primero, luego, finalmente).",
+      "palabras_clave": [
+        "tipología textual",
+        "narrativo",
+        "expositivo",
+        "argumentativo",
+        "comprensión lectora",
+        "conectores discursivos"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-002",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Figuras retóricas y recursos literarios",
+      "contenido": "Figuras retóricas que embellecen la expresión. Metáfora: identifica término real con otro imaginario. Comparación: relación de semejanza con como o cual. Personificación: atribuye cualidades humanas a objetos. Hipérbole: exageración. Anáfora: repite palabras al inicio. Aliteración: repite sonidos para efecto sensorial. Paralelismo: repite estructuras sintácticas. Antítesis: contrapone ideas opuestas. Ironía: expresa lo contrario con intención crítica. Epíteto: adjetivo explicativo que destaca cualidad inherente.",
+      "palabras_clave": [
+        "metáfora",
+        "comparación",
+        "personificación",
+        "hipérbole",
+        "anáfora",
+        "aliteración",
+        "antítesis",
+        "ironía",
+        "epíteto",
+        "figura retórica"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-003",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Matemáticas",
+      "titulo": "Ecuaciones de primer y segundo grado",
+      "contenido": "Ecuación de primer grado: ax + b = 0, solución x = -b/a. Si hay denominadores, se multiplica toda la ecuación por el mcm. Ecuación de segundo grado: ax cuadrado + bx + c = 0. Fórmula general: x = (-b +/- raiz(b cuadrado - 4ac)) / 2a. Discriminante: si es positivo dos soluciones reales, si cero una solución doble, si negativo sin soluciones reales. Ecuaciones incompletas: si falta b se despeja x cuadrado, si falta c se saca factor común.",
+      "palabras_clave": [
+        "ecuación",
+        "primer grado",
+        "segundo grado",
+        "discriminante",
+        "fórmula general",
+        "incógnita",
+        "solución real"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-004",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Matemáticas",
+      "titulo": "Funciones y representación gráfica",
+      "contenido": "Una función relaciona dos magnitudes: cada x (variable independiente) tiene un único y (variable dependiente). Se representa como y = f(x). El dominio son los valores que puede tomar x; la imagen o recorrido los valores que toma y. Representación en plano cartesiano ejes X e Y. Función lineal: f(x) = mx + n (m pendiente, n ordenada origen). Función cuadrática: f(x) = ax cuadrado + bx + c (parábola). Puntos de corte: x=0 (corte Y), y=0 (corte X). Monotonía: intervalos de crecimiento y decrecimiento.",
+      "palabras_clave": [
+        "función",
+        "dominio",
+        "recorrido",
+        "plano cartesiano",
+        "pendiente",
+        "parábola",
+        "lineal",
+        "cuadrática"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-005",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Inglés",
+      "titulo": "Present Simple vs Present Continuous",
+      "contenido": "Present Simple: acciones habituales, rutinas, hechos generales, horarios. Estructura: sujeto + verbo (tercera persona añade -s o -es). Negación: do/does + not. Preguntas: Do/Does + sujeto + verbo. Adverbios de frecuencia (always, usually, often, sometimes, rarely, never) antes del verbo principal. Present Continuous: acciones ocurriendo ahora, planes futuros cercanos, situaciones temporales. Sujeto + am/is/are + verbo terminado en -ing. Marcadores: now, at the moment, today, this week. Verbos de estado (know, believe, love, hate) no se usan en continuous.",
+      "palabras_clave": [
+        "present simple",
+        "present continuous",
+        "rutinas",
+        "acción en curso",
+        "adverbios de frecuencia",
+        "marcadores temporales"
+      ],
+      "dificultad": "básico"
+    },
+    {
+      "id": "gs-006",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Morfología: estructura y formación de palabras",
+      "contenido": "La morfología estudia la estructura interna de las palabras. La raíz o lexema aporta el significado fundamental. Morfemas flexivos: género, número, persona, tiempo, modo. Morfemas derivativos: prefijos (in-feliz, re-leer) y sufijos (libr-ería, pan-adero). Interfijos: sin significado entre raíz y sufijo (café-c-ito). Derivación: añadir afijos para crear palabras nuevas. Composición: unir dos o más palabras (abrelatas, sacacorchos, hispanoamericano). Parasíntesis: composición y derivación simultánea (sietemesino, pordiosero).",
+      "palabras_clave": [
+        "morfología",
+        "lexema",
+        "morfema",
+        "prefijo",
+        "sufijo",
+        "derivación",
+        "composición",
+        "parasíntesis",
+        "familia léxica"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-007",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Sintaxis: oración compuesta y subordinación",
+      "contenido": "La oración compuesta tiene más de un verbo. Coordinación: oraciones unidas por conjunciones (copulativas y/e/ni, disyuntivas o/u, adversativas pero/sino, explicativas es decir/esto es). Subordinación: una oración depende de otra. Subordinadas sustantivas (función de sustantivo: que, si, interrogativas indirectas), adjetivas o de relativo (que, quien, cuyo, donde), adverbiales (temporales cuando/mientras, causales porque/puesto que, consecutivas tan...que, condicionales si, concesivas aunque, finales para que).",
+      "palabras_clave": [
+        "oración compuesta",
+        "coordinación",
+        "subordinación",
+        "subordinada sustantiva",
+        "subordinada adjetiva",
+        "subordinada adverbial",
+        "nexo"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "gs-008",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Matemáticas",
+      "titulo": "Sistemas de ecuaciones lineales",
+      "contenido": "Sistema de ecuaciones lineales: conjunto de ecuaciones con varias incógnitas. La solución debe satisfacer todas simultáneamente. Métodos: sustitución (despejar y sustituir), igualación (despejar la misma incógnita e igualar), reducción (sumar/restar para eliminar una incógnita). Tipos: compatible determinado (solución única), compatible indeterminado (infinitas soluciones), incompatible (sin solución). Interpretación gráfica 2x2: rectas que se cortan (una solución), paralelas (ninguna), coincidentes (infinitas).",
+      "palabras_clave": [
+        "sistema de ecuaciones",
+        "sustitución",
+        "igualación",
+        "reducción",
+        "compatible determinado",
+        "incompatible",
+        "incógnita"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-009",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Matemáticas",
+      "titulo": "Inecuaciones y sistemas de inecuaciones",
+      "contenido": "Inecuación: desigualdad algebraica. Al multiplicar o dividir por número negativo la desigualdad cambia de sentido. Inecuaciones de primer grado: como ecuaciones pero con signo. Segundo grado: se calculan raíces y se analiza el signo en cada intervalo. Sistemas de inecuaciones: solución común a todas. Sistema de inecuaciones lineales con dos incógnitas: región del plano (polígono convexo). Programación lineal: optimiza función objetivo sujeta a restricciones representadas por inecuaciones.",
+      "palabras_clave": [
+        "inecuación",
+        "desigualdad",
+        "cambio de sentido",
+        "intervalo",
+        "sistema de inecuaciones",
+        "región factible",
+        "programación lineal"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "gs-010",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Inglés",
+      "titulo": "Past Tenses: Simple Past, Past Continuous, Present Perfect",
+      "contenido": "Simple Past: acciones completadas en pasado. Regulares: verbo + ed. Irregulares: tabla propia (go - went, eat - ate). Negación: didn't + verbo base. Past Continuous: acciones en progreso en pasado: was/were + verbo-ing. Usos: acciones interrumpidas (I was reading when you called), simultáneas (They were studying while I cooked). Present Perfect: conecta pasado y presente: have/has + participio. Usos: experiencias (I have visited Paris), resultados presentes (She has finished), with since/for. Marcadores: ever, never, already, yet, just, recently, so far.",
+      "palabras_clave": [
+        "simple past",
+        "past continuous",
+        "present perfect",
+        "verbos irregulares",
+        "since",
+        "for",
+        "already",
+        "yet",
+        "ever"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-011",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Inglés",
+      "titulo": "Future Tenses: Will, Going to, Present Continuous",
+      "contenido": "Will + verbo: predicciones (I think it will rain), decisiones espontaneas (I will answer), promesas (I will help you). Going to + verbo: planes previos (We are going to travel), predicciones con evidencia (Look at the clouds, it is going to rain). Present Continuous con valor futuro: planes fijos con fecha y hora (I am flying to Madrid on Monday). Future Perfect: will have + participio, acciones que habran terminado antes de un momento futuro (By next year I will have finished my degree).",
+      "palabras_clave": [
+        "will",
+        "going to",
+        "future plans",
+        "predicciones",
+        "present continuous future",
+        "future perfect"
+      ],
+      "dificultad": "intermedio"
+    },
+    {
+      "id": "gs-012",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Lengua Castellana",
+      "titulo": "Literatura del Siglo de Oro",
+      "contenido": "El Siglo de Oro espanol (XVI-XVII) es el maximo esplendor cultural. Poesia: Garcilaso de la Vega (soneto italiano), Fray Luis de Leon (ascetica), San Juan de la Cruz (mistica). Gongora: culteranismo (Soledades). Quevedo: conceptismo (Sonetos). Lope de Vega: renovo el teatro (Fuenteovejuna, El perro del hortelano). Calderon de la Barca: La vida es sueno. Tirso de Molina: Don Juan en El burlador de Sevilla. Cervantes: El Quijote, considerada la primera novela moderna.",
+      "palabras_clave": [
+        "Siglo de Oro",
+        "Garcilaso",
+        "Góngora",
+        "Quevedo",
+        "Lope de Vega",
+        "Calderón",
+        "Cervantes",
+        "El Quijote",
+        "culteranismo",
+        "conceptismo"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "gs-013",
+      "prueba": "Acceso a Grado Superior",
+      "asignatura": "Matemáticas",
+      "titulo": "Logaritmos y funciones exponenciales",
+      "contenido": "Logaritmo en base a de n es el exponente al que hay que elevar la base a para obtener n. Propiedades: log(a*b) = log a + log b, log(a/b) = log a - log b, log(a elevado n) = n * log a, log(base a) a = 1, log(base a) 1 = 0. Logaritmo decimal (base 10) y neperiano (base e, ln). La funcion exponencial es la inversa del logaritmo. Crecimiento exponencial: la variable esta en el exponente. Ecuaciones exponenciales se resuelven aplicando logaritmos. Aplicaciones: interes compuesto, crecimiento de poblaciones, desintegracion radiactiva.",
+      "palabras_clave": [
+        "logaritmo",
+        "exponencial",
+        "logaritmo decimal",
+        "logaritmo neperiano",
+        "propiedades logaritmos",
+        "crecimiento exponencial"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-001",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Comentario de Texto",
+      "titulo": "Estructura del comentario crítico",
+      "contenido": "El comentario crítico de texto es fundamental en acceso a la universidad. Estructura recomendada: 1) Lectura comprensiva y subrayado de ideas clave. 2) Resumen breve, objetivo, sin opinion propia. 3) Determinacion del tema y tesis del autor. 4) Analisis de estructura externa (parrafos, apartados) e interna (planteamiento, nudo, desenlace o introduccion, desarrollo, conclusion). 5) Comentario crítico personal con argumentos fundamentados. Cada parrafo debe desarrollar una idea con coherencia y cohesion. Cuidar ortografia y presentacion.",
+      "palabras_clave": [
+        "comentario crítico",
+        "resumen",
+        "tesis",
+        "estructura",
+        "argumentación",
+        "lectura comprensiva",
+        "coherencia"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-002",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Comentario de Texto",
+      "titulo": "Argumentación y recursos persuasivos",
+      "contenido": "La argumentación busca convencer al receptor mediante razones. Tipos de argumentos: de autoridad (citas de expertos), lógicos (deducción e inducción), basados en ejemplos, de causa-efecto y emocionales (apelación a sentimientos). Falacias: ad hominem (contra la persona), ad populum (apelación a la mayoría), falsa dicotomía (reducir a dos opciones), petición de principio (asumir lo que se quiere demostrar), ad ignorantiam (lo no probado falso es verdadero), pendiente resbaladiza (causa-efecto exagerado). Reconocer falacias es clave para criticar argumentos contrarios y evitarlas en los propios.",
+      "palabras_clave": [
+        "argumentación",
+        "autoridad",
+        "falacia",
+        "persuasión",
+        "lógica",
+        "ad hominem",
+        "ad populum",
+        "debate"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-003",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Matemáticas Aplicadas",
+      "titulo": "Límites y continuidad de funciones",
+      "contenido": "El límite de f(x) cuando x tiende a a es el valor al que se aproxima f(x). Se representa como limite cuando x tiende a a de f(x) = L. Una función es continua en a si: existe f(a), existe el límite cuando x tiende a a, y ambos coinciden. Discontinuidades: evitables (existe límite pero no coincide con f(a)), de salto (límites laterales distintos), asíntotas (tienden a infinito). Límites laterales por izquierda y derecha. Indeterminaciones: 0/0, infinito/infinito, 0·infinito, infinito - infinito. Cálculo: sustitución directa, factorización, racionalización, regla de L Hopital.",
+      "palabras_clave": [
+        "límite",
+        "continuidad",
+        "discontinuidad",
+        "asíntota",
+        "límite lateral",
+        "indeterminación",
+        "L'Hôpital"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-004",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Matemáticas Aplicadas",
+      "titulo": "Derivadas y aplicaciones",
+      "contenido": "La derivada mide la tasa de cambio instantánea, la pendiente de la recta tangente en un punto. Se denota f prima de x o dy/dx. Reglas de derivación: constante (0), x elevado n (n por x elevado n-1), suma (derivada de cada término), producto (f prima por g + f por g prima), cociente, regla de la cadena. Tabla: seno a coseno, coseno a -seno, e elevado x a e elevado x, ln x a 1/x. Aplicaciones: máximos y mínimos locales (derivada igual a 0), crecimiento y decrecimiento, puntos de inflexión (segunda derivada igual a 0), optimización de funciones.",
+      "palabras_clave": [
+        "derivada",
+        "pendiente",
+        "tangente",
+        "máximo",
+        "mínimo",
+        "optimización",
+        "regla de la cadena"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-005",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Historia",
+      "titulo": "La Transición Española (1975-1982)",
+      "contenido": "Periodo entre la muerte de Franco (1975) y la consolidación democrática. El rey Juan Carlos I impulsó las reformas. Adolfo Suárez, nombrado presidente, lideró la Ley para la Reforma Política (1976), que permitió las primeras elecciones democráticas (1977). Las Cortes Constituyentes redactaron la Constitución de 1978, aprobada en referéndum. El 23-F de 1981 fue un intento de golpe de Estado: el teniente coronel Tejero asaltó el Congreso de los Diputados. El PSOE de Felipe González ganó las elecciones de 1982 con mayoría absoluta, consolidando el sistema democrático y el primer cambio de gobierno pacífico.",
+      "palabras_clave": [
+        "transición",
+        "democracia",
+        "Constitución 1978",
+        "Suárez",
+        "23-F",
+        "Juan Carlos I",
+        "elecciones 1977",
+        "PSOE"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-006",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Historia",
+      "titulo": "La Guerra Civil Española (1936-1939)",
+      "contenido": "Comenzó tras el golpe de Estado del 17-18 de julio de 1936 contra el gobierno de la Segunda República. España quedó dividida en zona republicana (leal al gobierno) y sublevada o nacional (liderada por Franco). Episodios clave: Batalla de Madrid (1936), Batalla del Ebro (1938), caída de Cataluña (1939). La guerra terminó el 1 de abril de 1939 con la victoria de Franco, que instauró una dictadura que duró hasta 1975. Consecuencias: exilio republicano, represión, racionamiento, aislamiento internacional.",
+      "palabras_clave": [
+        "guerra civil",
+        "1936",
+        "Franco",
+        "República",
+        "nacional",
+        "sublevación",
+        "batalla del Ebro",
+        "dictadura"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-007",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Historia",
+      "titulo": "La Segunda República Española (1931-1936)",
+      "contenido": "La Segunda República se proclamó el 14 de abril de 1931 tras elecciones municipales que ganaron los republicanos. Alfonso XIII se exilió. Bienio reformista (1931-1933) con Azaña: Constitución de 1931 (democrática, laica), reforma agraria, militar, educativa y estatutos de autonomía (Cataluña). Bienio radical-cedista (1933-1935) con Lerroux y la CEDA frenó reformas, provocando la Revolución de Octubre de 1934 en Asturias. El Frente Popular ganó en febrero de 1936, pero la polarización social y los enfrentamientos llevaron al golpe de Estado de julio.",
+      "palabras_clave": [
+        "Segunda República",
+        "1931",
+        "Azaña",
+        "Constitución 1931",
+        "reforma agraria",
+        "Frente Popular",
+        "Revolución 1934"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-008",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Historia",
+      "titulo": "La Guerra Fría y sus consecuencias",
+      "contenido": "La Guerra Fría (1947-1991) fue la confrontación entre Estados Unidos (bloque capitalista) y la Unión Soviética (bloque comunista) sin enfrentamiento directo. Características: carrera armamentística nuclear, la OTAN frente al Pacto de Varsovia, la carrera espacial (Sputnik, Apolo 11), guerras proxy (Corea, Vietnam, Afganistán). Momentos clave: Crisis de los misiles en Cuba (1962), muro de Berlín (1961-1989), la Perestroika de Gorbachov (1985), caída del Muro de Berlín (1989) y disolución de la URSS (1991). Consecuencias: hegemonía de EEUU, expansión de la democracia liberal y globalización económica.",
+      "palabras_clave": [
+        "Guerra Fría",
+        "OTAN",
+        "Pacto de Varsovia",
+        "muro de Berlín",
+        "carrera espacial",
+        "Perestroika",
+        "Gorbachov",
+        "URSS"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-009",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Comentario de Texto",
+      "titulo": "Tipologías textuales avanzadas",
+      "contenido": "Los textos académicos y científicos requieren análisis más profundo. Texto expositivo-argumentativo: combina explicación objetiva con tesis defendida. Ensayo: reflexión personal con estructura libre pero argumentada. Artículo de opinión: breve, actualidad, tesis clara. Texto científico-técnico: preciso, objetivo, vocabulario especializado, estructura IMRyD (introducción, metodología, resultados, discusión). En todos ellos es clave identificar la tesis, los argumentos principales y secundarios, el registro lingüístico y los mecanismos de cohesión (anáforas, elipsis, conectores, campos semánticos).",
+      "palabras_clave": [
+        "texto académico",
+        "ensayo",
+        "artículo de opinión",
+        "texto científico",
+        "IMRyD",
+        "cohesión",
+        "registro lingüístico"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-010",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Matemáticas Aplicadas",
+      "titulo": "Integrales y cálculo de áreas",
+      "contenido": "La integral indefinida es la operación inversa de la derivada. Se representa como integral de f(x) dx = F(x) + C, donde F es primitiva de f. Integrales inmediatas: integral de x elevado n = x elevado (n+1) / (n+1), integral de 1/x = ln|x|, integral de e elevado x = e elevado x. La integral definida entre a y b calcula el área bajo la curva: integral de a a b de f(x) dx = F(b) - F(a) (Regla de Barrow). Aplicaciones: área entre curvas, volumen de sólidos de revolución, cálculo de centros de masa.",
+      "palabras_clave": [
+        "integral",
+        "primitiva",
+        "integral definida",
+        "área bajo la curva",
+        "Regla de Barrow",
+        "cálculo",
+        "sólido de revolución"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-011",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Historia",
+      "titulo": "El Franquismo: dictadura y sociedad (1939-1975)",
+      "contenido": "La dictadura de Franco duró de 1939 a 1975. Características: régimen autoritario con Franco como Jefe del Estado, partido único (FET de las JONS), nacionalcatolicismo, censura, represión de la oposición. Etapas: autarquía (1940s, aislamiento internacional, cartillas de racionamiento), desarrollismo (1960s, Planes de Desarrollo, turismo, emigración a Europa), tardofranquismo (1970s, crisis del petróleo, protestas obreras y estudiantiles, atentado de Carrero Blanco 1973). La sociedad española cambió profundamente en los 60 con la industrialización y el turismo de masas.",
+      "palabras_clave": [
+        "Franquismo",
+        "Franco",
+        "autarquía",
+        "nacionalcatolicismo",
+        "desarrollismo",
+        "censura",
+        "Carrero Blanco",
+        "oposición"
+      ],
+      "dificultad": "avanzado"
+    },
+    {
+      "id": "uni-012",
+      "prueba": "Acceso a la Universidad (+25/+45)",
+      "asignatura": "Matemáticas Aplicadas",
+      "titulo": "Probabilidad, combinatoria y distribuciones",
+      "contenido": "La combinatoria estudia las formas de agrupar elementos. Permutaciones: ordenaciones de todos los elementos (Pn = n!). Variaciones: ordenaciones de un subconjunto (Vn,m = n!/(n-m)!). Combinaciones: agrupaciones sin importar orden (Cn,m = n!/(m!(n-m)!). Regla de Laplace para sucesos equiprobables. Probabilidad condicionada: P(A|B) = P(A y B) / P(B). Sucesos independientes: P(A y B) = P(A) * P(B). Teorema de Bayes: actualiza probabilidades con nueva información. Distribuciones: binomial (experimentos dicotómicos repetidos) y normal (campana de Gauss, tipificación Z).",
+      "palabras_clave": [
+        "combinatoria",
+        "permutaciones",
+        "variaciones",
+        "combinaciones",
+        "probabilidad condicionada",
+        "Bayes",
+        "binomial",
+        "normal"
+      ],
+      "dificultad": "avanzado"
+    }
+  ]
+}
